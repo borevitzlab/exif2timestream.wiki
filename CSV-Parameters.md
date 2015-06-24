@@ -1,7 +1,7 @@
 #Outlines the various CSV input paramaters
 
 ###USE
-Boolean Value. Says whether or not to run this line. 
+Boolean Value. Says whether or not to run this line.  
 **e.g: 1**
 ###LOCATION
 Location where data is from
