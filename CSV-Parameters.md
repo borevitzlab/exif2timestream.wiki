@@ -56,7 +56,7 @@ The types of images stored here
 **e.g. jpg**
 ###PROJECT_OWNER
 The owner of the project
-** e.g. Borevitz **
+**e.g. Borevitz**
 ###TS_STRUCTURE
 A custom structure used for storing the folders. Acceptable headers which will be replaced if in capitals are:
 -use
@@ -80,4 +80,4 @@ A custom structure used for storing the folders. Acceptable headers which will b
 -project_owner
 ###FILENAME_DATE_MASK
 The mask will will be used to extract datetimes from the filename (only if datetime not stored in exif data)
-** e.g. %Y%m%d_%H%M%S **
+**e.g. %Y%m%d_%H%M%S**
