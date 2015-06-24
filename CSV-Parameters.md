@@ -4,24 +4,79 @@
 Boolean Value. Says whether or not to run this line.  
 **e.g: 1**
 ###LOCATION
-Location where data is from
+Location where data is from  
+**e.g: overstory_nadir**  
 ###CURRENT_EXPT
-Experiment ID
+Experiment ID  
+**e.g: fnqr-daintree**
 ###CAM_NUM
+Camera Number  
+**e.g: 01**
 ###user
+The user of the system
+**e.g: Fred**
 ###mode
+The mode that the system is running in. Usually batch
+**e.g: batch*
 ###METHOD
+The method that the line will use.  
+**Acceptable entries: copy, archive, move, resize, json**
 ###SOURCE
+The directory from which we will be scraping the images. Must be mounted on the system where the code is running  
+**e.g: /network/phenocam/data_is_here**
 ###DESTINATION
+The directory to where we will publish a timestream. Must be mounted on system where code is running
+**e.g: /network/phenocam/timestream_goes_here**
 ###ARCHIVE_DEST
+The directory where we are archiving this timestream. Must be mounted on system where code is running.  
+**e.g. /network/phenocam/timestream_archive**
 ###INTERVAL
+The number of minutes between each camera shot
+**e.g. 60**
 ###sunrise
+The start time which you would like to include images from
+**e.g 0700**
 ###sunset
+The end time which you would like to include images until
 ###EXPT_START
+The start date which you would like to include images from
+**e.g. 2000_01_01**
 ###EXPT_END
+The end date which you would like to include images until
+**e.g. 2015_01_01, OR now**
 ###camera_timezone
+The timezone in which the camera is situated
+**e.g. 1300**
 ###resolutions
+The resolutions you would like to store it by. the optional resolution after original will store the size which it will be resized to Categorised by "~original" "~original~<width>" or "~original~<width>x<height>"
+**e.g. ~originalx1080**
 ###IMAGE_TYPES
+The types of images stored here
+**e.g. jpg**
 ###PROJECT_OWNER
+The owner of the project
+**e.g. Borevitz **
 ###TS_STRUCTURE
+A custom structure used for storing the folders. Acceptable headers which will be replaced if in capitals are:
+-use
+-location
+-expt
+-cam_num
+-source
+-destination
+-archive_dest
+-expt_end
+-expt_start
+-interval
+-image_types
+-method
+-resolutions
+-sunrise
+-sunset
+-timezone
+-user
+-mode
+-project_owner
 ###FILENAME_DATE_MASK
+The mask will will be used to extract datetimes from the filename (only if datetime not stored in exif data)
+**e.g. %Y%m%d_%H%M%S **
