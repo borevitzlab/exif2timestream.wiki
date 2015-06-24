@@ -17,7 +17,7 @@ The user of the system
 **e.g: Fred**
 ###mode
 The mode that the system is running in. Usually batch
-**e.g: batch*
+**e.g: batch**
 ###METHOD
 The method that the line will use.  
 **Acceptable entries: copy, archive, move, resize, json**
