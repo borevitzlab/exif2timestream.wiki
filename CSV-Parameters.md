@@ -59,25 +59,25 @@ The owner of the project
 **e.g. Borevitz**
 ###TS_STRUCTURE
 A custom structure used for storing the folders. Acceptable headers which will be replaced if in capitals are:
-* -use
-* -location
-* -expt
-* -cam_num
-* -source
-* -destination
-* -archive_dest
-* -expt_end
-* -expt_start
-* -interval
-* -image_types
-* -method
-* -resolutions
-* -sunrise
-* -sunset
-* -timezone
-* -user
-* -mode
-* -project_owner
+* use
+* location
+* expt
+* cam_num
+* source
+* destination
+* archive_dest
+* expt_end
+* expt_start
+* interval
+* image_types
+* method
+* resolutions
+* sunrise
+* sunset
+* timezone
+* user
+* mode
+* project_owner
 
 ###FILENAME_DATE_MASK
 The mask will will be used to extract datetimes from the filename (only if datetime not stored in exif data)
