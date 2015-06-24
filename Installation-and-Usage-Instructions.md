@@ -20,3 +20,4 @@ Please note, for all csv input variable explinations, please read [CSV Parameter
 ### Point to images
 
 ### The magic command to run the code:
+    python -m exif2timestream -l log -d -c <Location of Config File>
