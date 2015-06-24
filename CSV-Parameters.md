@@ -38,6 +38,7 @@ The start time which you would like to include images from
 **e.g 0700**
 ###sunset
 The end time which you would like to include images until
+**e.g 1700**
 ###EXPT_START
 The start date which you would like to include images from
 **e.g. 2000_01_01**
