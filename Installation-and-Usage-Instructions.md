@@ -10,8 +10,8 @@ Please note, for all csv input variable explinations, please read [CSV Parameter
 ### Clone Git Repository
   $ git clone https://github.com/borevitzlab/exif2timestream.git
 ### Checkout Branch
-  $cd exif2timestream
-  $git checkout directory_changes_and_csv
+  $cd exif2timestream   
+$git checkout directory_changes_and_csv
 ### Install Dependencies
 
 ## Usage of program
