@@ -80,5 +80,12 @@ A custom structure used for storing the folders. Acceptable headers which will b
 * project_owner
 
 ###FILENAME_DATE_MASK
-The mask will will be used to extract datetimes from the filename (only if datetime not stored in exif data)
+The mask will will be used to extract date times from the filename (only if datetime not stored in exif data)
 **e.g. %Y%m%d_%H%M%S**
+
+### ORIENTATION (not yet implemented)
+Stores if the images need to be rotated according to the following:
+* '' (or nothing) : Leave image unrotated
+* '1' : Rotate image 90 degrees to the right
+* '2' : Rotate image 180 degrees (upside down)
+* '-1' : Rotate image 90 degrees to the left
