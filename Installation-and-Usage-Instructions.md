@@ -39,9 +39,11 @@ Next step is to checkout the latest branch at this point. eventually this will b
 
 `    $ git checkout directory_changes_and_csv`
 ### Install Dependencies
-I'm not sure why, but the install script will not install numpy properly. Therefore, you need to install this separately. 
+I'm not sure why, but the install script will not install numpy, scikit-image, and scipy properly. Therefore, you need to install these separately. 
 
 `    $ pip install numpy`
+`    $ pip install scipy`
+`    $ pip install scikit-image`
 
 This will install all required python packages for the system.
 
