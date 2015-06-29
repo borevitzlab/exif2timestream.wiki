@@ -39,7 +39,11 @@ Next step is to checkout the latest branch at this point. eventually this will b
 
 `    $ git checkout directory_changes_and_csv`
 ### Install Dependencies
-This will install all required python packages for the system. 
+I'm not sure why, but the install script will not install numpy properly. Therefore, you need to install this separately. 
+
+`    $ pip install numpy'
+
+This will install all required python packages for the system.
 
 `    $ ./install`
 ### Establish CSV File
