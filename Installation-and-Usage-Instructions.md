@@ -41,7 +41,7 @@ Next step is to checkout the latest branch at this point. eventually this will b
 ### Install Dependencies
 I'm not sure why, but the install script will not install numpy properly. Therefore, you need to install this separately. 
 
-`    $ pip install numpy'
+`    $ pip install numpy`
 
 This will install all required python packages for the system.
 
