@@ -15,21 +15,26 @@ Next step is to create a directory for you to work inside. In this case, we will
 `    $ mkdir exif`
 
 `    $ cd exif`
+
 Now we will create the Virtual environment
 
 `    $ virtualenv venv`
+
 At this point we have created our python virtual environment. Any time we wish to use this virtual environment we must run the command:
 
 `    $ source venv/bin/activate`
+
 Any time we want to stop using this virtual environment we must run the command (but we don't need to run this now):
 
 `    $ deactivate`
+
 ### Clone Git Repository and checkout Branch
 The first step is to clone the repository where the exif2timestream code resides, and enter the directory
 
 `    $ git clone https://github.com/borevitzlab/exif2timestream.git`
 
 `    $ cd exif2timestream   `
+
 Next step is to checkout the latest branch at this point. eventually this will be pulled back into the develop branch. 
 
 `    $ git checkout directory_changes_and_csv`
