@@ -83,9 +83,20 @@ A custom structure used for storing the folders. Acceptable headers which will b
 The mask will will be used to extract date times from the filename (only if datetime not stored in exif data)
 **e.g. %Y%m%d_%H%M%S**
 
+### FN_PARSE
+Will only grab images which have this exact string somewhere in their file name. Good for when images of different cameras are all mixed together. An empty entry will add all file names, regardless. 
+**e.g. "Overstory" will add the image 
+
+../large_folder/Overstory_nadir/subfolder/asdf/1.jpg
+
+But won't Add the image
+../large_folder/Understory_nadir/subfolder/asdf/1.jpg
+
+If the string is anywhere in the file path, then it will be matched up. So if you entered "asdf" both above images would be entered
 ### ORIENTATION (not yet implemented)
 Stores if the images need to be rotated according to the following:
 * '' (or nothing) : Leave image unrotated
 * '1' : Rotate image 90 degrees to the right
 * '2' : Rotate image 180 degrees (upside down)
 * '-1' : Rotate image 90 degrees to the left
+
