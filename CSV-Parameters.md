@@ -90,6 +90,7 @@ Will only grab images which have this exact string somewhere in their file name.
 ../large_folder/Overstory_nadir/subfolder/asdf/1.jpg
 
 But won't Add the image
+
 ../large_folder/Understory_nadir/subfolder/asdf/1.jpg
 
 If the string is anywhere in the file path, then it will be matched up. So if you entered "asdf" both above images would be entered
