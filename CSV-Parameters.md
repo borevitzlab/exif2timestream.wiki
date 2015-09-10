@@ -118,6 +118,7 @@ A custom structure used for storing the folders. Acceptable headers which will b
 * user
 * mode
 * project_owner
+
 ### DATASETID
 Stores the field which identifies which dataset the images belong to. The idea being that if the same camera in the same location starts taking images of a new location, the DATASETID would change, signifying a new timestream
 ** e.g. 1 **
