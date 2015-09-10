@@ -6,7 +6,7 @@ Boolean Value. Says whether or not to run this line.
 ###LOCATION
 Location where data is from  
 **e.g: overstory_nadir**  
-###CURRENT_EXPT
+###EXPT
 Experiment ID  
 **e.g: fnqr-daintree**
 ###CAM_NUM
@@ -94,10 +94,32 @@ But won't Add the image
 ../large_folder/Understory_nadir/subfolder/asdf/1.jpg
 
 If the string is anywhere in the file path, then it will be matched up. So if you entered "asdf" both above images would be entered
-### ORIENTATION (not yet implemented)
-Stores if the images need to be rotated according to the following:
-* '' (or nothing) : Leave image unrotated
-* '1' : Rotate image 90 degrees to the right
-* '2' : Rotate image 180 degrees (upside down)
-* '-1' : Rotate image 90 degrees to the left
-
+### ORIENTATION
+Stores if the images need to be rotated anti-clockwise. Entry is rotation in degrees. 
+### FN_Structure
+Extremely similar to the TS_STRUCTURE field, except used for the filename of images. 
+A custom structure used for storing the folders. Acceptable headers which will be replaced if in capitals are:
+* use
+* location
+* expt
+* cam_num
+* source
+* destination
+* archive_dest
+* expt_end
+* expt_start
+* interval
+* image_types
+* method
+* resolutions
+* sunrise
+* sunset
+* timezone
+* user
+* mode
+* project_owner
+### DATASETID
+Stores the field which identifies which dataset the images belong to. The idea being that if the same camera in the same location starts taking images of a new location, the DATASETID would change, signifying a new timestream
+** e.g. 1 **
+### TIMESHIFT
+Shifts the timestream images times by the given value. Useful if images are in UTC, and need to be shifted for sunrise / sunset
