@@ -46,11 +46,3 @@ This will install all required python packages for the system.
 If you need to create a CSV file from scratch, one with the most up-to-date headers can be found in the directory:
 `   exif2timestream/test/config.csv `
 _For all information related to the CSV required, please see [CSV Parameters](https://github.com/borevitzlab/exif2timestream/wiki/CSV-Parameters)_
-## Usage of program
-When running the code its important to remember a couple of things. 
-* The system is multi threaded, that means the more cores you have, the faster the code will run. 
-* Resizing images takes orders of magnitude longer than timestreaming the image. If you opt to also resize on the fly, be aware that this will slow down processing times. 
-
-### The command to run the code:
-
-`    $ python exif2timestream.py -l log -d -c <Location of Config File>`
