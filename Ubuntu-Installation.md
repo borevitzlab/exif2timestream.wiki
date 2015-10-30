@@ -5,7 +5,7 @@ _Please note, for all csv input variable explinations, please read [CSV Paramete
 
 ## Installation Instructions
 
-### Setup Virtual Python Environment
+### Setup Virtual Python Environment (Optional)
 First Step is to make sure you have virtualenv installed. This can be done with:
 
 `    $ pip install virtualenv`
@@ -35,26 +35,22 @@ The first step is to clone the repository where the exif2timestream code resides
 
 `    $ cd exif2timestream   `
 
-Next step is to checkout the latest branch at this point. eventually this will be pulled back into the develop branch. 
+Next step is to checkout the latest branch at this point. eventually this will be pulled back into the master branch. 
 
-`    $ git checkout directory_changes_and_csv`
+`    $ git checkout develop`
 ### Install Dependencies
-I'm not sure why, but the install script will not install numpy, scikit-image, and scipy properly. Therefore, you need to install these separately. 
-
-`    $ pip install numpy`
-`    $ pip install scipy`
-`    $ pip install scikit-image`
-
 This will install all required python packages for the system.
 
-`    $ ./install`
+`    $ sudo ./install`
 ### Establish CSV File
-For all information related to the CSV required, please see [CSV Parameters](https://github.com/borevitzlab/exif2timestream/wiki/CSV-Parameters)
+If you need to create a CSV file from scratch, one with the most up-to-date headers can be found in the directory:
+`   exif2timestream/test/config.csv `
+_For all information related to the CSV required, please see [CSV Parameters](https://github.com/borevitzlab/exif2timestream/wiki/CSV-Parameters)_
 ## Usage of program
 When running the code its important to remember a couple of things. 
 * The system is multi threaded, that means the more cores you have, the faster the code will run. 
-* Resizing images takes orders of magnitude longer than timestreaming the image. 
+* Resizing images takes orders of magnitude longer than timestreaming the image. If you opt to also resize on the fly, be aware that this will slow down processing times. 
 
-### The magic command to run the code:
+### The command to run the code:
 
-`    $ python -m exif2timestream -l log -d -c <Location of Config File>`
+`    $ python exif2timestream.py -l log -d -c <Location of Config File>`
