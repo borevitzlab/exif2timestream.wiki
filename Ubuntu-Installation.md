@@ -48,10 +48,12 @@ Some computers may not have the required system packages required for Exif2times
 
 ` $ sudo ./extra_install.sh`
 
-### Install Dependencies
+### Install Dependencies (Optional)
 This will install all required python packages for the system.
 
 `    $ sudo ./install`
+
+If this fails, then you may need to run the extra_install script. 
 
 ## Test Installation
 To test the installation, simply navigate to the root directory, and run `python exif2timestream.py`. 
