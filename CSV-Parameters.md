@@ -124,10 +124,10 @@ Stores the field which identifies which dataset the images belong to. The idea b
 ** e.g. 1 **
 ### TIMESHIFT
 Shifts the timestream images times by the given value. Useful if images are in UTC, and need to be shifted for sunrise / sunset
-### NAME (Not Implemented)
+### NAME 
 Stores the field which will be the name of the timestream. This is the "User Friendly" namme
 ** e.g. Tumb Overstory Nadir **
-### JSON_UPDATES (Not Implemented). 
+### JSON_UPDATES
 Stores which fields will be entered in the new json. Done to avoid overwriting some fields when updating a specific timestream. If none, then all json fields will be populated. 
 Else, needs to contain, in caps, the name of every json field the user wishes to have populated
 ** e.g. NAME,TS_END
@@ -149,3 +149,7 @@ Choices are:
 * HEIGHT
 * ACCESS
 * THUMBNAILS
+
+### USERFRIENDLYNAME
+
+### LARGE_JSON
