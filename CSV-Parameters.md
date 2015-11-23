@@ -73,7 +73,7 @@ The user of the system
 
 
 ###RESOLUTIONS
-The resolutions you would like to store it by. the optional resolution after original will store the size which it will be resized to Categorised by "~original" "~original~<width>" or "~original~<width>x<height>"
+The resolutions you would like to store it by. the optional resolution after original will store the size which it will be resized to Categorised by "~original" "~original~<[width]" or "~original~[width]x[height]"
 **e.g. ~originalx1080**
 
 ###PROJECT_OWNER
