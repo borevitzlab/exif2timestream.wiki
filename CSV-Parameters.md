@@ -181,9 +181,11 @@ Choices are:
 ## Replaceable Parameters
 This section highlights the changes that can be made by some of the Replaceable parameters as listed above. 
 Generally, these fields will replace the field with their value, if its all capitals. 
-For example EXPT/LOCATION-CCAM_NUM will replace EXPT, LOCATION, and CAM_NUM with their values. Resulting in 
+For example 
 
-** BVZ-0000/GC00-C01 **
+**EXPT/LOCATION-CCAM_NUM **will replace EXPT, LOCATION, and CAM_NUM with their values. Resulting in 
+
+**BVZ-0000/GC00-C01**
 
 Replacement fields which can be used are:
 * use
