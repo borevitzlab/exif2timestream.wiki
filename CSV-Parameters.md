@@ -29,7 +29,7 @@ Camera Number
 The method that the line will use.  
 **Acceptable entries: copy, archive, move, resize, json**
 
-###mode
+###MODE
 The mode that the system is running in. Usually batch
 **e.g: batch**
 
@@ -67,7 +67,6 @@ The end time which you would like to include images until
 The timezone in which the camera is situated
 **e.g. 1300**
 
-
 ###USER
 The user of the system
 **e.g: Fred**
@@ -82,26 +81,17 @@ The owner of the project
 **e.g. Borevitz**
 
 ###TS_STRUCTURE
-A custom structure used for storing the folders. Acceptable headers which will be replaced if in capitals are:
-* use
-* location
-* expt
-* cam_num
-* source
-* destination
-* archive_dest
-* expt_end
-* expt_start
-* interval
-* image_types
-* method
-* resolutions
-* sunrise
-* sunset
-* timezone
-* user
-* mode
-* project_owner
+A custom structure used for storing the folders. This is a replaceable field. See Replaceable Paramaters. 
+This field stores the folder structure for everything between the Destination folder, and the YYYY folder of the timestream. 
+The default value is 
+
+`EXPT/LOCATION-CCAM_NUM-DATASETID/{folder}/EXPT-CCAM_NUM-DATASETID`
+
+This would result in a folder structure `BVZ-0000/GC-00-C01-F01/original/BVZ-0000-C01-F01~fullres-orig`
+
+The only difference here is the {folder} field which will be replaced with original, or outputs, accordingly. 
+
+This will ALWAYS be appended with ~{res}-{step} which will store the resolution, and setp of the timestream. This is done automatically for you. 
 
 ###FILENAME_DATE_MASK
 The mask will will be used to extract date times from the filename (only if datetime not stored in exif data)
