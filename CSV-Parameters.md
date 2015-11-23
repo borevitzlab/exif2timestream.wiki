@@ -183,7 +183,7 @@ This section highlights the changes that can be made by some of the Replaceable 
 Generally, these fields will replace the field with their value, if its all capitals. 
 For example 
 
-**EXPT/LOCATION-CCAM_NUM ** will replace EXPT, LOCATION, and CAM_NUM with their values. Resulting in 
+**EXPT/LOCATION-CCAM_NUM** will replace EXPT, LOCATION, and CAM_NUM with their values. Resulting in 
 
 **BVZ-0000/GC00-C01**
 
