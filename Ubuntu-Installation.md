@@ -51,10 +51,7 @@ This will install all required python packages for the system.
 
 `    $ sudo ./install`
 
-### Establish CSV File
-If you need to create a CSV file from scratch, one with the most up-to-date headers can be found in the directory:
-`   exif2timestream/test/config.csv `
-_For all information related to the CSV required, please see [CSV Parameters](https://github.com/borevitzlab/exif2timestream/wiki/CSV-Parameters)_
-
-### Test Installation
-To test the installation, simply navigate to the root directory, and run python exif2timestream.py. 
+## Test Installation
+To test the installation, simply navigate to the root directory, and run `python exif2timestream.py`. 
+You should recieve the following output: 
+` processed 0 images in 0.00 seconds`
