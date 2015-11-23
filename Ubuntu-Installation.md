@@ -3,24 +3,26 @@ This Document provides instructions on how to install Exif2Timestream to an ubun
 
 _Please note, for all csv input variable explinations, please read [CSV Parameters](https://github.com/borevitzlab/exif2timestream/wiki/CSV-Parameters)_
 
-## Install Git
+## Git Repository
+### Install Git
 You will need to install git, in order to download the exif2timestream package. 
 Open a terminal and type: 
 `sudo apt-get install -y git`
 
-## Clone the repository
+### Clone the repository
 Open a terminal and navigate to the directory where you want the exif2timestream package. 
 ` git clone https://github.com/borevitzlab/exif2timestream.git`
 
-## Switch Branch
+### Switch Branch
 Open a terminal and navigate inside the exif2timestream directory. Run the command:
 ` git checkout develop`
 
 ## Setup Virtual Python Environment (Optional)
+### Install Virtualenv
 First Step is to make sure you have virtualenv installed. This can be done with:
 
 `    $ pip install virtualenv`
-
+### Setup Virtualenv
 Next step is to create a directory for you to work inside. In this case, we will call it exif. We also need to move inside this directory at the same time. 
 
 `    $ mkdir exif`
@@ -42,7 +44,7 @@ Any time we want to stop using this virtual environment we must run the command 
 ## Install Requirements
 
 ### Install System packages
-Some computers may not have the required system packages required for Exif2timestream.py.. These include python, ect. A script has been created for just this purpose. Yu can run it by running the command 
+Some computers may not have the required system packages required for Exif2timestream.py. These include python, libjpeg ect. A script has been created for just this purpose. You can run it by running the command 
 
 ` $ sudo ./extra_install.sh`
 
@@ -54,4 +56,4 @@ This will install all required python packages for the system.
 ## Test Installation
 To test the installation, simply navigate to the root directory, and run `python exif2timestream.py`. 
 You should recieve the following output: 
-` processed 0 images in 0.00 seconds`
+`Processed a total of 0 images in 0.00 seconds`
