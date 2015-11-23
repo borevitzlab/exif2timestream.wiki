@@ -73,7 +73,7 @@ The user of the system
 
 
 ###RESOLUTIONS
-The resolutions you would like to store it by. the optional resolution after original will store the size which it will be resized to Categorised by "~original" "~original~<[width]" or "~original~[width]x[height]"
+The resolutions you would like to store it by. the optional resolution after original will store the size which it will be resized to. This value is the width of the resized image, unless it is rotated, then this becomes the height. Categorised by "~original" "~original~[width]" or "~original~[width]x[height]"
 **e.g. ~originalx1080**
 
 ###PROJECT_OWNER
@@ -108,41 +108,38 @@ But won't Add the image
 ../large_folder/Understory_nadir/subfolder/asdf/1.jpg
 
 If the string is anywhere in the file path, then it will be matched up. So if you entered "asdf" both above images would be entered
+
 ### ORIENTATION
-Stores if the images need to be rotated anti-clockwise. Entry is rotation in degrees. 
+Stores if the images need to be rotated anti-clockwise. Entry is rotation in degrees.
+ 
 ### FN_Structure
-Extremely similar to the TS_STRUCTURE field, except used for the filename of images. 
-A custom structure used for storing the folders. Acceptable headers which will be replaced if in capitals are:
-* use
-* location
-* expt
-* cam_num
-* source
-* destination
-* archive_dest
-* expt_end
-* expt_start
-* interval
-* image_types
-* method
-* resolutions
-* sunrise
-* sunset
-* timezone
-* user
-* mode
-* project_owner
+A custom structure used for storing the filenames. This is a replaceable field. See Replaceable Paramaters. 
+This sets the filename of all images. The default is:
+
+`EXPT-LOCATION-CCAM_NUM-DATASETID~{res}-{step}`
+
+This would result in a file named: `BVZ-0000-GC-00-C01-F01~fullres-orig_2012_04_02_12_12_12.jpg`
+
+This will ALWAYS be appended with the _YEAR_MONTH_DAY_HOUR_MINUTE_SECOND fields. 
 
 ### DATASETID
 Stores the field which identifies which dataset the images belong to. The idea being that if the same camera in the same location starts taking images of a new location, the DATASETID would change, signifying a new timestream
 ** e.g. 1 **
+
+The -F will always be applied which adding a datasetID
+
 ### TIMESHIFT
-Shifts the timestream images times by the given value. Useful if images are in UTC, and need to be shifted for sunrise / sunset
-### NAME 
-Stores the field which will be the name of the timestream. This is the "User Friendly" namme
+Shifts the timestream images times by the given value. Useful if images are in UTC, and need to be shifted for sunrise / sunset. Argument is number of hours. 
+** e.g. 10 **
+
+### USERFRIENDLYNAME 
+Stores the field which will be the name of the timestream. This is the "User Friendly" name. This is also a replaceable field. See Replacable Paramaters Below. 
 ** e.g. Tumb Overstory Nadir **
+
+Default value is EXPT-LOCATION-CCAM_NUM-DATASETID
+
 ### JSON_UPDATES
-Stores which fields will be entered in the new json. Done to avoid overwriting some fields when updating a specific timestream. If none, then all json fields will be populated. 
+Stores which fields will be entered in the new LARGE json. Done to avoid overwriting some fields when updating a specific timestream. If none, then all json fields will be populated. 
 Else, needs to contain, in caps, the name of every json field the user wishes to have populated
 ** e.g. NAME,TS_END
 Choices are: 
@@ -164,9 +161,9 @@ Choices are:
 * ACCESS
 * THUMBNAILS
 
-### USERFRIENDLYNAME
-
 ### LARGE_JSON
+A boolean string, used for determining if you want a large json of all processed cameras outputted to the destination directory. Useful for uploading to the webpage. 
+**e.g. 1**
 
 ## Replaceable Parameters
 This section highlights the changes that can be made by some of the Replaceable parameters as listed above. 
