@@ -1,5 +1,5 @@
 #Outlines the various CSV input paramaters
-## Required Paramaters
+## Required Parameters
 
 ###USE
 Boolean Value. Says whether or not to run this line.  
