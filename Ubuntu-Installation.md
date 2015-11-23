@@ -3,9 +3,20 @@ This Document provides instructions on how to install Exif2Timestream to an ubun
 
 _Please note, for all csv input variable explinations, please read [CSV Parameters](https://github.com/borevitzlab/exif2timestream/wiki/CSV-Parameters)_
 
-## Installation Instructions
+## Install Git
+You will need to install git, in order to download the exif2timestream package. 
+Open a terminal and type: 
+`sudo apt-get install -y git`
 
-### Setup Virtual Python Environment (Optional)
+## Clone the repository
+Open a terminal and navigate to the directory where you want the exif2timestream package. 
+` git clone https://github.com/borevitzlab/exif2timestream.git`
+
+## Switch Branch
+Open a terminal and navigate inside the exif2timestream directory. Run the command:
+` git checkout develop`
+
+## Setup Virtual Python Environment (Optional)
 First Step is to make sure you have virtualenv installed. This can be done with:
 
 `    $ pip install virtualenv`
@@ -28,20 +39,18 @@ Any time we want to stop using this virtual environment we must run the command 
 
 `    $ deactivate`
 
-### Clone Git Repository and checkout Branch
-The first step is to clone the repository where the exif2timestream code resides, and enter the directory
+## Install Requirements
 
-`    $ git clone https://github.com/borevitzlab/exif2timestream.git`
+### Install System packages
+Some computers may not have the required system packages required for Exif2timestream.py.. These include python, ect. A script has been created for just this purpose. Yu can run it by running the command 
 
-`    $ cd exif2timestream   `
+` $ sudo ./extra_install.sh`
 
-Next step is to checkout the latest branch at this point. eventually this will be pulled back into the master branch. 
-
-`    $ git checkout develop`
 ### Install Dependencies
 This will install all required python packages for the system.
 
 `    $ sudo ./install`
+
 ### Establish CSV File
 If you need to create a CSV file from scratch, one with the most up-to-date headers can be found in the directory:
 `   exif2timestream/test/config.csv `
