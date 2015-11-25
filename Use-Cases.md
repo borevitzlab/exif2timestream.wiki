@@ -123,7 +123,7 @@ and you wanted to resize these images to 1920, and maintain a similar folder str
 * IMAGE_TYPES: jpg
 * LOCATION: Understory
 * RESOLUTIONS: ~original~1920
-* TS_STRUCTURE: 
+* TS_STRUCTURE: EXPT/LOCATION-CCAM_NUM/{folder}/EXPT-LOCATION-CCAM_NUM
 
 ### Rotating Images
 ## Deleting Images By Time and Date
