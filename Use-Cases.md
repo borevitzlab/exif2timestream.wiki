@@ -66,13 +66,21 @@ If the string was
 **20120901_122732**  meaning the 12:27:32, 1st of September, 2012, then your FILENAME_DATE_MASK would be 
 
 %Y%m%d_%H%M%S
+
+## Customising the Output
+This section describes the different ways you can customise the output of the program. 
+
+When dealing with the output, its best to think of it as four separate parts. Destination, Timestream Strucutre, Date folders, and Filename. 
+
+    /images/Timestreams/BVZ-0000/Original/Location-C01~fullres-orig/2015/2015_11/2015_11_01/BVZ00000-Location-C01~fullres-orig_2015_11_01_12_12_12.jpg
+    | Destination      |   Editable TS Structure      |COMPULSORY  |   Date folders        |  Editable Filename  |               COMPULSORY           |
+### Custom Timestream Structure Path
+### Custom File Name
 ## Timestreaming Images
 ### Copying and Timestreaming Images
 ### Moving and Timestreaming Images
 ### Moving and Archiving Images
 ### Resizing Images
-### Custom Folder Path
-### Custom File Name
 ### Rotating Images
 ## Deleting Images By Time and Date
 ## Listing Images By Time and Date
