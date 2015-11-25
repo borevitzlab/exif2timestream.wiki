@@ -61,7 +61,11 @@ Sometimes images don't have the date taken stored in the image metadata, instead
 
 This is a string value which stores how to get the date from the filename. Character meanings can be found [here. ](https://docs.python.org/2/library/time.html#time.strftime)
 
-If the string was 20120901_122732 meaning the 12:27:32, 1st of September, 2012, then your FILENAME_DATE_MASK would be %Y%m%d_%H%M%S
+If the string was 
+
+**20120901_122732**  meaning the 12:27:32, 1st of September, 2012, then your FILENAME_DATE_MASK would be 
+
+%Y%m%d_%H%M%S
 ## Timestreaming Images
 ### Copying and Timestreaming Images
 ### Moving and Timestreaming Images
