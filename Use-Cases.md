@@ -89,10 +89,42 @@ The **FN_STRUCTURE** csv parameter determines the editable portion of the filena
 
 The FN_STRUCTURE **CANNOT** contain any folder separators, or underscores. 
 ## Time streaming Images
+This portion describes the methods used by the program, and the different times you would use these. 
 ### Copying and Timestreaming Images
+This is useful for when you wish to timestream images without deleting them from their original directory. This can be when you wish to experiment on a copy of the data, and then re-timestream it. 
+
+This can be achieved by setting the **METHOD** csv parameter to copy. 
 ### Moving and Timestreaming Images
+This is useful for when you wish to timestream images, and not continue storing the images in the source directory. This will timestream the images, and remove them from the source directory. 
+
+
+This can be achieved by setting the **METHOD** csv parameter to move
 ### Moving and Archiving Images
+This is useful for when you wish to timestream the images, remove them from their original source directory, but keep a copy backed up somewhere. This is useful if you have a designated "Backup" folder / hard drive / server location. 
+
+This can be achieved by setting the **METHOD** csv paramater to archive. 
 ### Resizing Images
+This is a useful tool if you have a large number of full size timestreams and now wish to downsize all of the images. This can be useful for displaying images on the web. Note: This will not work on raw images. 
+
+If you have a fullres timestream of jpg images located at :
+
+` /images/timestreams/BVZ-0000/Understory-C01/original/BVZ-0000-Understory-C01~fullres-orig/`
+
+and you wanted to resize these images to 1920, and maintain a similar folder structure, then you would need the following CSV paramaters:
+
+* SOURCE: /images/timestreams/BVZ-0000/Understory-C01/original/BVZ-0000-Understory-C01~fullres-orig/
+* DESTINATION: /images/timestreams
+* EXPT: BVZ-0000
+* CAM_NUM : 1
+* MODE: resize
+* INTERVAL: 1
+* EXPT_START: 1900_01_01
+* EXPT_END: now
+* IMAGE_TYPES: jpg
+* LOCATION: Understory
+* RESOLUTIONS: ~original~1920
+* TS_STRUCTURE: 
+
 ### Rotating Images
 ## Deleting Images By Time and Date
 ## Listing Images By Time and Date
