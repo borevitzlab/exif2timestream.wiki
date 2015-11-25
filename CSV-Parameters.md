@@ -63,7 +63,7 @@ The start time which you would like to include images from
 The end time which you would like to include images until
 **e.g 1700**
 
-###camera_timezone
+###CAMERA_TIMEZONE
 The timezone in which the camera is situated
 **e.g. 1300**
 
@@ -74,7 +74,7 @@ The user of the system
 
 ###RESOLUTIONS
 The resolutions you would like to store it by. the optional resolution after original will store the size which it will be resized to. This value is the width of the resized image, unless it is rotated, then this becomes the height. Categorised by "~original" "~original~[width]" or "~original~[width]x[height]"
-**e.g. ~originalx1080**
+**e.g. ~original~1920x1080**
 
 ###PROJECT_OWNER
 The owner of the project
