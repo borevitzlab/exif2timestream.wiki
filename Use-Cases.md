@@ -140,17 +140,17 @@ Please note a couple of things when rotating:
 Sometimes its useful to perform actions other than time streaming on already established time streams. These include things like: Listing images which fall outside a specific date range, or actually delete these. Another useful thing is to gain statistics about a time-stream, such as its start / end date, number of images, size of images, and therefore size of timestream, and also checking for any gaps in the timestream. 
 ### Deleting Images By Time and Date
 To delete images by time and date, we first need to gain an understanding of the parameters we need to provide:
-* *USE*:
-* *TIMESTREAM_NAME*:
-* *ROOT_PATH*:
-* *ARCHIVE_DEST*:
-* *DELETE_DEST* :
-* *EXPT_END* : 
-* *EXPT_START* : 
-* *START_TIME* : 
-* *END_TIME* : 
-* *IMAGE_TYPES* : 
-* *DATE_MASK* : 
+* **USE**:
+* **TIMESTREAM_NAME**:
+* **ROOT_PATH**:
+* **ARCHIVE_DEST**:
+* **DELETE_DEST** :
+* **EXPT_END** : 
+* **EXPT_START** : 
+* **START_TIME** : 
+* **END_TIME** : 
+* **IMAGE_TYPES** : 
+* **DATE_MASK** : 
 ### Listing Images By Time and Date
 ### Statistics on Timestreams
 TBA
