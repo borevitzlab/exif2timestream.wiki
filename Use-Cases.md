@@ -126,5 +126,31 @@ and you wanted to resize these images to 1920, and maintain a similar folder str
 * TS_STRUCTURE: EXPT/LOCATION-CCAM_NUM/{folder}/EXPT-LOCATION-CCAM_NUM
 
 ### Rotating Images
-## Deleting Images By Time and Date
-## Listing Images By Time and Date
+Sometimes Images are stored in an orientation which is not correct. Therefore, its useful to be able to rotate these images as you process them. 
+
+This is where the *ORIENTATION* field comes in handy. You need to enter the number of degrees you wish to rotate in a counter clockwise direction. 
+
+So if your images are upside down, you would need to enter "180". Or, if they need to be rotated Clockwise, enter "270". 
+
+Please note a couple of things when rotating:
+* Rotating is a slow process. This is one of the more computationally intensive tasks. Expect processing time to slow down considerably. 
+* When rotating AND resizing images, the leading measurement that resized images will be stored by will be their height. So if you resize and rotate images so they are stored as 1080x1920, then the image name will be ..~1920-orig
+
+## Operations on Timestreams
+Sometimes its useful to perform actions other than time streaming on already established time streams. These include things like: Listing images which fall outside a specific date range, or actually delete these. Another useful thing is to gain statistics about a time-stream, such as its start / end date, number of images, size of images, and therefore size of timestream, and also checking for any gaps in the timestream. 
+### Deleting Images By Time and Date
+To delete images by time and date, we first need to gain an understanding of the parameters we need to provide:
+* *USE*:
+* *TIMESTREAM_NAME*:
+* *ROOT_PATH*:
+* *ARCHIVE_DEST*:
+* *DELETE_DEST* :
+* *EXPT_END* : 
+* *EXPT_START* : 
+* *START_TIME* : 
+* *END_TIME* : 
+* *IMAGE_TYPES* : 
+* *DATE_MASK* : 
+### Listing Images By Time and Date
+### Statistics on Timestreams
+TBA
