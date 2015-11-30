@@ -162,5 +162,14 @@ To operate this mode:
 `python DeleteImagesByTime.py -l <log file location> -d -c <location of config csv> -t <number of threads> `
 
 ### Listing Images By Time and Date
+This mode is selected when you simply want to get a list of all the images which would be moved by the above script. This is useful for checking to see which time streams have a lot of data which is not necessary, and you can then communicate to their respective owners that they may need to clean up their data. 
+
+This mode will generate a JSON for each experiment in the specified delete dest folder. This will contain a list of all the images which are outside the specified ranges. 
+
+To operate this mode: 
+* Fill out your CSV as required. 
+* Run the process with the command :
+`python ListImagesByTime.py -l <log file location> -d -c <location of config csv> -t <number of threads> `
+
 ### Statistics on Timestreams
 TBA
