@@ -152,13 +152,15 @@ To delete or list images by time and date, we first need to gain an understandin
 * **DATE_MASK** : Date mask (If Required) for getting dates of images
 
 ### Deleting Images By Time and Date
-This mode is selected when you want to filter out all images which fall outside the specified start and end date, OR, the start and end time. This is useful if you have photographs before / after your experiment ends, or if you have photographs before sunrise, or after sunset. 
+This is selected when you want to filter out all images which fall outside the specified start and end date, OR, the start and end time. This is useful if you have photographs before / after your experiment ends, or if you have photographs before sunrise, or after sunset. 
+
 This mode is selected when you just want to move everything which fits the above category to a specified location. This can be your backup location if you don't want to delete the images. If you do wish to delete the images, then simply delete this location after processing. When Deleting Images by date and time, its important to note images are not actually deleted, but instead moved. 
 
 To operate this mode: 
 * Fill out your CSV as required. 
 * Run the process with the command :
 `python DeleteImagesByTime.py -l <log file location> -d -c <location of config csv> -t <number of threads> `
+
 ### Listing Images By Time and Date
 ### Statistics on Timestreams
 TBA
