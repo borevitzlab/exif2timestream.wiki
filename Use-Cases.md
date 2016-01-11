@@ -137,7 +137,7 @@ Please note a couple of things when rotating:
 * When rotating AND resizing images, the leading measurement that resized images will be stored by will be their height. So if you resize and rotate images so they are stored as 1080x1920, then the image name will be ..~1920-orig
 
 ## Operations on Timestreams
-Sometimes its useful to perform actions other than time streaming on already established time streams. These include things like: Listing images which fall outside a specific date range, or actually delete these. Another useful thing is to gain statistics about a time-stream, such as its start / end date, number of images, size of images, and therefore size of timestream, and also checking for any gaps in the timestream. 
+Sometimes its useful to perform actions other than time streaming on already established time streams. These include things like: Listing images which fall outside a specific date range, or actually delete these. Another useful thing is to check for any gaps in the timestream. 
 
 To delete or list images by time and date, we first need to gain an understanding of the parameters we need to provide:
 * **USE**: Whether or not we want to use this timestream (1 OR 0)
@@ -171,5 +171,10 @@ To operate this mode:
 * Run the process with the command :
 `python ListImagesByTime.py -l <log file location> -d -c <location of config csv> -t <number of threads> `
 
-### Statistics on Timestreams
-TBA
+### Gaps on Timestreams
+This mode is useful for checking multiple timestreams at once for missing images. Also this is used for graphing each timestreams missing images over time, and for listing all of the timestreams percentage of missing images. 
+
+To run this mode, you will only need to provide two things: a input directory, and an output directory. 
+The input directory is the parent directory in which all of your time streams (That you wish to check) reside. 
+The output directory is where you want the summary data (graph and csv) to be written to. 
+The individual graph and csv for each timestream will be inside its parent folder. 
