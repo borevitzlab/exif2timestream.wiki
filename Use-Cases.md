@@ -186,25 +186,28 @@ The command to run the auditing code is:
 ### Generating JSON on already formed Timestream
 This mode is useful for generating a json for already existing timestreams (which do not have a json). The most important thing to remember when performing this mode, is to make sure that the csv is filled out correctly, that is, the same way they would be if you were processing images. The interval, timestream format, and destination directory are all extremely important. The source paramater should point to the root folder of the fullres-orig timestream, and ensure that you have subfolders on. 
 
-If I had a timestream located at **/timestreams/original/BVZ000-GC001-C01~fullres-orig **, which had a downsized version at **/timestreams/outputs/BVZ000-GC001-C01~1920-orig ** and an interval of 5 minutes, then i would have the following csv setup: 
+If you wish to have a large json generated from all of the timestreams in this csv (for mass uploading to a webpage) then set large_json to true
 
-USE LOCATION
-**CAM_NUM**
+If I had a timestream located at **/timestreams/BVZ000/original/BVZ000-GC001-C01~fullres-orig **, which had a downsized version at **/timestreams/BVZ000/outputs/BVZ000-GC001-C01~1920-orig ** and an interval of 5 minutes, then i would have the following csv setup (all non mentioned parameters would be as per normal): 
 
-**METHOD**
+**LOCATION**: GC001
 
-**SOURCE**
+**CAM_NUM**: 1
 
-**DESTINATION**
+**METHOD**: json
 
-**INTERVAL**
+**SOURCE**: /timestreams/BVZ000/original/BVZ000-GC001-C01~fullres-orig
 
-**EXPT**
+**DESTINATION** : /timestreams
 
-**RESOLUTIONS**
+**INTERVAL** : 5
 
-**TS_STRUCTURE**
+**EXPT**: BVZ000
 
-**SUBFOLDER**
+**RESOLUTIONS**: original~1920
 
-**LARGE_JSON**
+**TS_STRUCTURE** EXPT/{folder}/EXPT-LOCATION-CCAM_NUM
+
+**SUBFOLDER** True
+
+**LARGE_JSON** True
