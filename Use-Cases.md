@@ -178,3 +178,9 @@ To run this mode, you will only need to provide two things: a input directory, a
 The input directory is the parent directory in which all of your time streams (That you wish to check) reside. 
 The output directory is where you want the summary data (graph and csv) to be written to. 
 The individual graph and csv for each timestream will be inside its parent folder. 
+
+The command to run the auditing code is:
+
+`python TimestreamAudit.py -d <input directory> -o <output directory> `
+
+### Generating JSON on already formed Timestream
