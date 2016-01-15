@@ -14,6 +14,9 @@ Follow the prompts as directed for installation.
 
 ## 3. Install Python
 The easiest way to install python on windows is to grab the installer from [Python.Org](https://www.python.org/downloads/). Currently exif2timestream supports python 2.7, with support for python 3 coming soon. 
+* Refer to installation instructions here: http://docs.python-guide.org/en/latest/starting/install/win/#setuptools-pip to get python fully working. 
+  * You will want to right-click and save both the python script files in the SetupTools section to your python scripts folder (most likely location is here: `C:\Python27\Scripts`)
+  * After you have saved these scripts, open a command window, navigate to the scripts folder and run each of the scripts: `python ez_setup.py` and: python `get-pip.py`.
 
 Follow the direction provided on the site for installation, but make sure you add python to the path variables. 
 
@@ -29,4 +32,3 @@ If you wish to confirm the installation was successful, simply navigate inside t
 You should recieve the following output:
 
 `Processed a total of 0 images in 0.00 seconds`
-
