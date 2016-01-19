@@ -13,9 +13,6 @@ Open a terminal and type:
 Open a terminal and navigate to the directory where you want the exif2timestream package. 
 ` git clone https://github.com/borevitzlab/exif2timestream.git`
 
-### Switch Branch
-Open a terminal and navigate inside the exif2timestream directory. Run the command:
-` git checkout develop`
 
 ## Setup Virtual Python Environment (Optional)
 ### Install Virtualenv
