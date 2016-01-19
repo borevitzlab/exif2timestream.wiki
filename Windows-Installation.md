@@ -10,7 +10,6 @@ Follow the prompts as directed for installation.
 1. Open GitBash
 2. Navigate to the directory you wish to place exif2timestream
 3. Clone the repository: ` git clone https://github.com/borevitzlab/exif2timestream.git`
-4. Checkout the Develop branch : `git checkout develop`
 
 ## 3. Install Python
 The easiest way to install python on windows is to grab the installer from [Python.Org](https://www.python.org/downloads/). Currently exif2timestream supports python 2.7, with support for python 3 coming soon. 
